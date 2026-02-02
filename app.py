@@ -13,6 +13,7 @@ from tensorflow.keras.preprocessing.sequence import pad_sequences
 
 # -------------------- NLTK SETUP --------------------
 nltk.download('punkt')
+nltk.download("punkt_tab")
 nltk.download('wordnet')
 
 # -------------------- PATHS --------------------
